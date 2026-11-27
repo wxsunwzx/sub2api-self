@@ -139,6 +139,7 @@ docs/*
 !docs/mcp.md
 !docs/PAYMENT.md
 !docs/PAYMENT_CN.md
+!docs/SECONDARY_RELAY_GUIDE_CN.md
 !docs/ADMIN_PAYMENT_INTEGRATION_API.md
 !docs/ASYNC_IMAGE_TASKS.md
 !docs/OPENAI_IMAGES_CODEX.md
